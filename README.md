@@ -29,7 +29,6 @@ infrawalk demo
 | Project | What it does · 소개 |
 | --- | --- |
 | **[nightshift](https://github.com/catchmeif404/nightshift)** | One coding agent builds a ticket on a branch. Another reviews it before you merge.<br>한 에이전트가 브랜치에서 티켓을 구현하고, 다른 에이전트가 병합 전에 검토합니다. |
-| **[gitguard](https://github.com/catchmeif404/git-commit-identity-guard)** | Check your Git identity and remote before pushing.<br>푸시 전에 Git 작성자 정보와 원격 저장소를 확인합니다. |
 | **[DevDNA](https://github.com/catchmeif404/DevDNA)** | Discover your coding patterns through public GitHub activity.<br>공개 GitHub 활동으로 내 코딩 습관을 살펴봅니다. |
 
 ## Apps & games · 앱과 게임
